@@ -1,0 +1,6 @@
+@mixin d-flex ($justify, $align,$derection){
+  display: flex;
+  justify-content:$justify;
+  align-items: $align;
+  flex-direction:$derection ;
+}
