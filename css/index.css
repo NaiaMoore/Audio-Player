@@ -467,7 +467,7 @@ template {
 }
 
 #welcome-screen {
-  display: none;
+  display: block;
 }
 
 .welcome-wrapper {
